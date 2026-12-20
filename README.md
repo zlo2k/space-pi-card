@@ -1,12 +1,14 @@
 # Space Pi Card
 
+**С версии Space Pi Connect 0.3.0 карточка встроена в [основную интеграцию](https://github.com/zlo2k/ha-space-pi).** Для новой установки достаточно [скачать Space Pi Connect в HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=zlo2k&repository=ha-space-pi&category=integration).
+
+Если у тебя уже есть эта карточка, обнови основную интеграцию, перезапусти Home Assistant и обнови страницу. Затем можно удалить отдельный пакет Space Pi Card из HACS. Существующие карточки на панели сохраняют настройки. [Подробности перехода](https://github.com/zlo2k/ha-space-pi#обновление-с-версии-020).
+
 Карточка Home Assistant для двух виртуальных камер [Space Pi Connect](https://github.com/zlo2k/ha-space-pi). Показывает температуру, влажность, материал, прогресс и оставшееся время. Можно настроить и запустить демоцикл, остановку нужно подтвердить. На узком экране камеры расположены друг под другом.
 
 ![Предпросмотр на демоданных](preview.png)
 
-[Установить через HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=zlo2k&repository=space-pi-card&category=plugin)
-
-## Установка
+## Установка для прежней интеграции 0.2.0
 
 1. Настрой [интеграцию Space Pi Connect](https://github.com/zlo2k/ha-space-pi). Она предоставляет две сущности работы камер и действия. Для кнопок разреши управление демоциклами в интеграции.
 2. В HACS открой меню ⋮ → «Пользовательские репозитории». Добавь `https://github.com/zlo2k/space-pi-card` с типом «Панель управления» (Dashboard). Скачай **Space Pi Card**.
